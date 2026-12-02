@@ -8,6 +8,8 @@ Installers only. The source code is private.
 
 This link always serves the newest version. Your browser may ask you to allow installs from it.
 
+**Seeing "package invalid" or "App not installed"?** An older DeadDropper (1.0.0) is on the phone, signed with a different key. Uninstall DeadDropper, then install again. This is needed only once.
+
 All versions and checksums: [Releases](https://github.com/anandsharma099/DeadDropper-releases/releases).
 
 Signing certificate SHA-256 (every release must match):
